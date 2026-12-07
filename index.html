@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShelfHold - Library Book Reservation</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <header>
+        <div class="brand">
+            <img src="./images/logo.png" alt="ShelfHold lizard logo" class="logo">
+            <h1>ShelfHold</h1>
+        </div>
+        <p>Campus Library Book Reservation</p>
+    </header>
+
+    <main>
+        <p class="instruction">Reserve up to 3 books online, then pick them up at the front desk.</p>
+
+        <section class="rules">
+            <h2>Borrowing Rules</h2>
+            <ul>
+                <li>Max 3 books per reservation</li>
+                <li>Reference books: 3-day loan only</li>
+            </ul>
+        </section>
+
+        <section class="form-section">
+            <h2>Reservation Form</h2>
+
+            <form id="reserveForm">
+                <div class="form-row">
+                    <div class="field">
+                        <label for="fullName">Full name</label>
+                        <input type="text" id="fullName" name="fullName" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="studentId">Student ID number</label>
+                        <input type="text" id="studentId" name="studentId" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="field">
+                        <label for="category">Book category</label>
+                        <select id="category" name="category" required>
+                            <option value="">Choose a category</option>
+                            <option value="Fiction">Fiction</option>
+                            <option value="Science">Science</option>
+                            <option value="History">History</option>
+                            <option value="Programming">Programming</option>
+                            <option value="Reference">Reference</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label for="bookTitle">Book title</label>
+                        <input type="text" id="bookTitle" name="bookTitle" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="field">
+                        <label for="numBooks">Number of books</label>
+                        <select id="numBooks" name="numBooks" required>
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label for="pickupDate">Pickup date</label>
+                        <input type="date" id="pickupDate" name="pickupDate" required>
+                    </div>
+                </div>
+
+                <fieldset>
+                    <legend>Loan length</legend>
+                    <input type="radio" id="loan3" name="loanLength" value="3" required>
+                    <label for="loan3">3 days</label>
+
+                    <input type="radio" id="loan7" name="loanLength" value="7">
+                    <label for="loan7">7 days</label>
+
+                    <input type="radio" id="loan14" name="loanLength" value="14">
+                    <label for="loan14">14 days</label>
+                </fieldset>
+
+                <button type="submit">Reserve Books</button>
+            </form>
+
+            <div id="message" aria-live="polite"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Library hours: Mon-Fri 8am-6pm | Location: 2nd floor, Main Building</p>
+        <p>&copy; 2026 ShelfHold</p>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>
