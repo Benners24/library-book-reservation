@@ -1,0 +1,14 @@
+Web Programming Laboratory Activity 3 - Reflection
+Project: ShelfHold - Campus Library Book Reservation
+
+1. What problem does your page solve, and for whom?
+
+So basically, my page is for students who want to borrow books from the campus library but, like, don't want to walk all the way there just to find out the book is already taken. For example, if a student needs a programming book for a project, they can just fill out the form online, pick a pickup date, and then go get it at the front desk. It kind of saves them time, and it also helps the library staff because they already know, like, what books to prepare and when the student is coming.
+
+2. Which design choice did you make for those users, and why?
+
+One design choice I made was putting the "Borrowing Rules" box right above the form. I did that because, honestly, students usually just skip to the form and start typing, so if the rules are right there before the form, they'll actually see them, like the max of 3 books and the 3-day limit for Reference books. Another choice was making the number of books a dropdown with only 1 to 3, so, for example, a student can't accidentally type 10 books. I also made the form stack into one column on phones, because, you know, a lot of students will probably use this on their phone.
+
+3. What does your JavaScript validation rule check?
+
+My JavaScript rule basically checks if the student picked a Reference book and then chose a loan length that's longer than 3 days. So, for example, if someone picks Reference and 14 days, the page shows a red message saying Reference books can only be borrowed for 3 days, and it tells them to pick 3 days or, like, a different category. The good thing is everything they typed stays in the form, so they don't have to start over. Once they fix it, the red message goes away and a green confirmation shows up with their name, the number of books, the category, the book title, and the pickup date.
